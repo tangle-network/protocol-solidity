@@ -8499,15 +8499,9 @@ tar-stream@2.2.0:
     readable-stream "^3.1.1"
 
 tar@7.5.11, tar@7.5.22, tar@^4.0.2, tar@^7.4.3, tar@^7.5.4:
-  version "7.5.22"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-7.5.22.tgz#a696f998136e71487dc3f869a85bba2c67971ba9"
-  integrity sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==
-  dependencies:
-    "@isaacs/fs-minipass" "^4.0.0"
-    chownr "^3.0.0"
-    minipass "^7.1.2"
-    minizlib "^3.1.0"
-    yallist "^5.0.0"
+  version "8.0.0"
+  resolved "https://registry.yarnpkg.com/tar/-/tar-8.0.0.tgz#53d393c107786e69c5160f9bc7510a2979dbe69b"
+  integrity sha512-tpXKQS/jFJRDHsrSWBJf4SFCS7R2L/l7yDlujqDVMtb/Vafxcix6pbpHRjAsWUC0MwUfgjo+LYcYwQEpxbGV5Q==
 
 terser-webpack-plugin@^5.3.17:
   version "5.6.1"
