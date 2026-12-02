@@ -119,9 +119,6 @@
     "**/nx/minimatch/brace-expansion": "5.0.12",
     "**/nx/brace-expansion": "5.0.12",
     "**/@nx/devkit/minimatch/brace-expansion": "5.0.12",
-    "**/cacache/glob": "14.0.6",
-    "**/@npmcli/map-workspaces/glob": "14.0.6",
-    "**/@npmcli/package-json/glob": "14.0.6",
     "**/terser": "5.51.3"
   }
 }
